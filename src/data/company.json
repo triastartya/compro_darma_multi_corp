@@ -1,0 +1,31 @@
+{
+  "name": "PT. Darmawan Multi Corp",
+  "shortName": "DMC Corp",
+  "tagline": "Aesthetic Enterprise & Software Engineering Solutions",
+  "whatsapp": "085900271292",
+  "whatsappFormatted": "+62 859-0027-1292",
+  "email": "contact@darmawancorp.com",
+  "address": "Jl. Wonowaluyo Mukti Timur 3 No 379, Semarang",
+  "googleMapsUrl": "https://maps.google.com/?q=Jl.+Wonowaluyo+Mukti+Timur+3+No+379,+Semarang",
+  "establishedYear": 2018,
+  "statistics": [
+    { "id": "projects", "value": "150+", "label": "Web & Mobile Projects Done" },
+    { "id": "clients", "value": "80+", "label": "Enterprise Partners" },
+    { "id": "retention", "value": "98%", "label": "Client Satisfaction Rate" },
+    { "id": "engineers", "value": "45+", "label": "Senior Software Engineers" }
+  ],
+  "values": [
+    {
+      "title": "Corporate Integrity",
+      "description": "Menjamin kerahasiaan data (NDA), skalabilitas kode tinggi, dan keberlanjutan produk pasca rilis."
+    },
+    {
+      "title": "Modern & Fast UI",
+      "description": "Setiap sistem dirancang dengan framework modern yang super cepat, responsif, dan ramah pengguna."
+    },
+    {
+      "title": "Continuous Support",
+      "description": "Layanan pemeliharaan berkelanjutan, optimasi performa berkala, dan penanganan bug secepat kilat."
+    }
+  ]
+}

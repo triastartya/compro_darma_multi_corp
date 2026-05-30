@@ -1,0 +1,106 @@
+[
+  {
+    "id": "erp",
+    "title": "Enterprise Resource Planning (ERP)",
+    "icon": "Briefcase",
+    "description": "Sistem terintegrasi untuk mengelola seluruh aspek operasional bisnis Anda mulai dari procurement, warehousing, produksi, hingga distribusi barang.",
+    "features": [
+      "Manajemen rantai pasokan (Supply Chain)",
+      "Otomatisasi alur kerja antar divisi",
+      "Laporan analis performa real-time",
+      "Modul kustomisasi sesuai model bisnis"
+    ],
+    "badge": "Enterprise"
+  },
+  {
+    "id": "crm",
+    "title": "Customer Relationship Management (CRM)",
+    "icon": "Users",
+    "description": "Kelola siklus hidup pelanggan dengan cerdas. Tingkatkan konversi penjualan, rekam aktivitas prospek, dan optimalkan kepuasan customer secara otomatis.",
+    "features": [
+      "Sales pipeline & tracker otomatis",
+      "Riwayat komunikasi pelanggan terpusat",
+      "Sistem keluhan dan helpdesk tiket",
+      "Analisis perilaku & retensi customer"
+    ],
+    "badge": "Marketing"
+  },
+  {
+    "id": "hris",
+    "title": "Human Resource Information System (HRIS)",
+    "icon": "UserCheck",
+    "description": "Kepegawaian yang jauh lebih efisien. Atur presensi berbasis GPS/wajah, penggajian (payroll) otomatis, klaim reimburse, hingga rekrutmen karyawan baru.",
+    "features": [
+      "Perhitungan Payroll & Pajak PPh 21 otomatis",
+      "Absensi mobile presisi tinggi",
+      "Evaluasi KPI dan manajemen kinerja",
+      "Sistem pengajuan izin & cuti digital"
+    ],
+    "badge": "Operational"
+  },
+  {
+    "id": "healthcare",
+    "title": "Healthcare & Telemedicine",
+    "icon": "HeartPulse",
+    "description": "Sistem Informasi Manajemen Rumah Sakit (SIMRS) dan Platform Telemedisin untuk menjembatani konsultasi dokter dengan pasien secara realtime.",
+    "features": [
+      "Integrasi rekam medis elektronik (EMR)",
+      "Video call konsultasi dokter-pasien",
+      "Resep obat digital & apotek online",
+      "Manajemen jadwal dinas klinis"
+    ],
+    "badge": "Healthcare"
+  },
+  {
+    "id": "inventory",
+    "title": "Inventory & Asset Management",
+    "icon": "Layers",
+    "description": "Kontrol sirkulasi stok barang gudang Anda secara akurat. Hindari kehabisan stok (stockout) atau kelebihan stok (overselling) melalui deteksi IoT & barcode.",
+    "features": [
+      "Scan barcode & QR-Code sirkulasi",
+      "Penilaian aset terdepresiasi otomatis",
+      "Notifikasi sisa stok kritis (low stock alert)",
+      "Multi-gudang (multi-warehouse) sinkronisasi"
+    ],
+    "badge": "Logistics"
+  },
+  {
+    "id": "retail",
+    "title": "Retail & Omni-channel POS",
+    "icon": "ShoppingBag",
+    "description": "Sistem Kasir Modern (Point of Sale) yang terhubung langsung ke e-commerce Anda untuk pencatatan penjualan ritel offline maupun online secara seamless.",
+    "features": [
+      "Manajemen harga promo & diskon dinamis",
+      "Kasir multi-kasir & cetak struk nirkabel",
+      "Sinkronisasi e-commerce API",
+      "Akuntansi ritel langsung terbuat"
+    ],
+    "badge": "Commerce"
+  },
+  {
+    "id": "booking-gateway",
+    "title": "Booking System & Payment Gateway",
+    "icon": "CreditCard",
+    "description": "Sistem reservasi online untuk hotel, salon, event, atau jasa profesional lengkap dengan verifikasi pembayaran otomatis via Payment Gateway nasional.",
+    "features": [
+      "Kalender reservasi interaktif bebas tabrakan",
+      "Integrasi Midtrans, Xendit, atau Doku",
+      "Invoice digital interaktif",
+      "E-ticket / QR Check-In system"
+    ],
+    "badge": "Commerce"
+  },
+  {
+    "id": "finance",
+    "title": "Finance & Custom Enterprise Apps",
+    "icon": "LineChart",
+    "description": "Sistem akuntansi, e-faktur pajak, rekonsiliasi bank otomatis, serta pembuatan software kustom skala korporasi yang tangguh terhadap request tinggi.",
+    "features": [
+      "Laporan Keuangan LRA, Neraca, & Rugi Laba",
+      "E-Faktur Pajak auto-generate & ekspor",
+      "Penyelarasan mutasi mut otomatis (Bank Rekonsiliasi)",
+      "Arsitektur Microservices handal"
+    ],
+    "badge": "Financial"
+  }
+]

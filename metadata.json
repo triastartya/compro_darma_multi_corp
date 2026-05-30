@@ -1,0 +1,8 @@
+{
+  "name": "PT. Darmawan Multi Corp",
+  "description": "Modern Enterprise Software House & Digital Transformation Partner offering ERP, CRM, HRIS, and customized corporate solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

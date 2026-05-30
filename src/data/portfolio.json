@@ -1,0 +1,226 @@
+[
+  {
+    "id": "hris-system",
+    "name": "Sistem Human Resource (HRIS)",
+    "description": "Sistem pengelolaan kepegawaian modern terintegrasi, dirancang khusus untuk mengotomatisasi absensi geo-fencing, perhitungan payroll terintegrasi BPJS & PPh 21, dan pengajuan klaim staf secara real-time.",
+    "kategori": "Enterprise System",
+    "fitur_utama": [
+      "Absensi Mobile dengan deteksi GPS dan face-recognition",
+      "Kalkulator BPJS Ketenagakerjaan, Kesehatan, dan PPh 21 terotomatisasi",
+      "Portal karyawan mandi (ESS - Employee Self Service)",
+      "Penilaian performa karyawan berbasis KPI & OKR"
+    ],
+    "teknologi": ["Vue.js", "Nuxt.js", "TailwindCSS", "Node.js", "PostgreSQL", "PWA"],
+    "thumbnail": "hris_dashboard"
+  },
+  {
+    "id": "inventory-system",
+    "name": "Sistem Inventory & Stock",
+    "description": "Platform pemantauan persediaan multi-gudang (multi-warehouse) yang handal dengan dukungan barcode/QR scanning, manajemen FIFO/LIFO, dan notifikasi kelangkaan stok otomatis.",
+    "kategori": "Operational System",
+    "fitur_utama": [
+      "Pelacakan stok multi-warehouse dan transfer barang antar gudang",
+      "Pencetakan dan pemindaian barcode/QR untuk check-in/check-out",
+      "Manajemen retur pembelian dan penjualan otomatis",
+      "Stok opname digital dengan sinkronisasi instan"
+    ],
+    "teknologi": ["Vue.js", "Vite", "TailwindCSS", "NestJS", "MongoDB", "Express"],
+    "thumbnail": "inventory_gudang"
+  },
+  {
+    "id": "crm-sales-system",
+    "name": "Sistem Sales Management CRM",
+    "description": "Software manajemen prospek dan relasi pelanggan terpadu untuk memberdayakan tim sales Anda melacak aktivitas deals, mengotomatisasi follow-up WhatsApp, dan memvisualisasikan sales pipeline.",
+    "kategori": "Operational System",
+    "fitur_utama": [
+      "Kanban board visual untuk melacak proses deal (Negosiasi, Won, Lost)",
+      "Otomatisasi blast media promosi whatsapp & jadwal followup",
+      "Laporan komisi tim sales dan performa aktivitas harian",
+      "Segmentasi kontak pelanggan berbasis RFM (Recency, Frequency, Monetary)"
+    ],
+    "teknologi": ["Nuxt.js", "TailwindCSS", "REST API", "PWA", "MySQL", "ChartJS"],
+    "thumbnail": "crm_kanban"
+  },
+  {
+    "id": "lra-accounting",
+    "name": "Sistem Akuntansi LRA",
+    "description": "Sistem pelaporan Laporan Realisasi Anggaran (LRA) dan akuntansi instansi pemerintahan/BUMN yang akurat, mematuhi standar akuntansi nasional dan mempermudah audit keuangan.",
+    "kategori": "Enterprise System",
+    "fitur_utama": [
+      "Penyusunan anggaran belanja daerah & pengeluaran program belanja",
+      "Generasi instan diagram LRA (Laporan Realisasi Anggaran)",
+      "Audit log transaksional lengkap untuk akuntabilitas tinggi",
+      "Ekspor laporan komparatif ke format PDF/XLS standar nasional"
+    ],
+    "teknologi": ["Nuxt.js", "Vite", "TailwindCSS", "Laravel API", "PostgreSQL"],
+    "thumbnail": "accounting_ledger"
+  },
+  {
+    "id": "booking-gateway-system",
+    "name": "Sistem Booking Online & Payment Gateway",
+    "description": "Engine pemesanan jasa, jadwal janji temu, atau sewa ruang serbaguna, didukung oleh sistem proteksi bayar instan menggunakan payment gateway terkemuka.",
+    "kategori": "Commerce System",
+    "fitur_utama": [
+      "Kalender booking interaktif dengan anti-double-booking algorithm",
+      "Integrasi API Midtrans & Xendit dengan validasi VA & E-wallet instan",
+      "Notifikasi tanda konfirmasi booking otomatis via WA & Email",
+      "Manajemen refund dan penyesuaian jadwal dinamis"
+    ],
+    "teknologi": ["Vue.js", "Nuxt.js", "TailwindCSS", "REST API", "PWA", "Midtrans SDK"],
+    "thumbnail": "booking_payment"
+  },
+  {
+    "id": "asset-maintenance-system",
+    "name": "Sistem Aset dan Maintenance Aset",
+    "description": "Aplikasi manajemen siklus hidup dan pemeliharaan rutin aset perusahaan guna meminimalkan kerusakan tak terduga (preventive maintenance scheduling).",
+    "kategori": "Operational System",
+    "fitur_utama": [
+      "Pencatatan aset tetap dengan depresiasi otomatis (garis lurus/saldo menurun)",
+      "Penjadwalan servis rutin (preventive maintenance) berkala",
+      "Work order digital untuk menugaskan teknisi perbaikan lapangan",
+      "Geotagging lokasi fisik pemasangan aset strategis"
+    ],
+    "teknologi": ["React", "TailwindCSS", "Node.js", "MongoDB", "PWA", "Maps API"],
+    "thumbnail": "asset_tracker"
+  },
+  {
+    "id": "tickets-gateway-system",
+    "name": "Sistem Tiketing Online & Payment Gateway",
+    "description": "Sistem penerbitan e-tiket konser, bioskop, atau taman rekreasi secara digital dengan sistem deteksi kapasitas penonton dan validasi check-in cepat berbasis ponsel.",
+    "kategori": "Commerce System",
+    "fitur_utama": [
+      "Pilihat tempat duduk (seat selector) interaktif realtime",
+      "Pembayaran instan payment gateway instan QRIS dan Mobile Banking",
+      "Sistem pemindai QR Check-In yang aman dari kecurangan pemakaian ganda",
+      "Dashboard statistik penjualan harian dan tingkat okupansi"
+    ],
+    "teknologi": ["Nuxt.js", "TailwindCSS", "REST API", "PWA", "Xendit SDK", "Socket.io"],
+    "thumbnail": "ticketing_seats"
+  },
+  {
+    "id": "retail-system",
+    "name": "Sistem Retail & Omnichannel POS",
+    "description": "Software point-of-sale modern untuk toko ritel dengan integrasi multirantai cabang, transfer stok antar cabang, skema loyalitas pelanggan, dan inventaris terpusat.",
+    "kategori": "Commerce System",
+    "fitur_utama": [
+      "Aplikasi Kasir super cepat dengan caching offline (tetap bisa transaksi)",
+      "Sistem poin loyalitas pembeli untuk meningkatkan retensi",
+      "Kelola daftar varian ukuran, warna, dan harga grosir khusus",
+      "Rekap kas harian, setoran kasir, dan integrasi EDC bank"
+    ],
+    "teknologi": ["Vue.js", "Vite", "TailwindCSS", "REST API", "PWA", "IndexedDB"],
+    "thumbnail": "retail_pos"
+  },
+  {
+    "id": "restaurant-system",
+    "name": "Sistem Restoran & Kitchen Display",
+    "description": "Solusi digitalisasi restoran mulai dari e-menu meja menggunakan QR-Code, antrean pesanan dapur (Kitchen Display System), hingga kasir dan bill splitting.",
+    "kategori": "Commerce System",
+    "fitur_utama": [
+      "Pemesanan mandiri pelanggan via scan QR meja tanpa install aplikasi",
+      "Kitchen Monitor display untuk antrean koki mengolah makanan",
+      "Fitur patungan bill (bill splitting) dan pencatatan komisi server/waiter",
+      "Manajemen porsi bahan baku resep (recipe inventory costing)"
+    ],
+    "teknologi": ["Nuxt.js", "TailwindCSS", "Socket.io", "Node.js", "PostgreSQL"],
+    "thumbnail": "resto_kitchen"
+  },
+  {
+    "id": "workshop-system",
+    "name": "Sistem Bengkel & Service Center",
+    "description": "Software khusus manajemen bengkel otomotif untuk mencatat riwayat servis kendaraan pelanggan, penjualan suku cadang (sparepart), hingga pembagian komisi montir.",
+    "kategori": "Operational System",
+    "fitur_utama": [
+      "Database riwayat perbaikan berdasarkan nomor plat kendaraan",
+      "Pencatatan jasa mekanik dan pembagian komisi montir otomatis",
+      "Pengingat servis berkala otomatis ke WhatsApp pelanggan",
+      "Kartu kerja bengkel (Work Order) transparan"
+    ],
+    "teknologi": ["Vue.js", "TailwindCSS", "Laravel API", "MySQL", "REST API"],
+    "thumbnail": "workshop_auto"
+  },
+  {
+    "id": "clinic-system",
+    "name": "Sistem Klinik & Rekam Medis",
+    "description": "Sistem Informasi Manajemen Klinik pratama/spesialis yang mempercepat proses pendaftaran pasien, antrean dokter, e-resep apotek, serta integrasi BPJS P-Care.",
+    "kategori": "Healthcare System",
+    "fitur_utama": [
+      "Rekam Medis Elektronik (e-RME) berstandar SatuSehat Kemenkes",
+      "Antrean monitor visual pasien di ruang tunggu",
+      "Apotek terintegrasi dengan penyerahan obat & kartu stok otomatis",
+      "Integrasi BPJS P-Care untuk rujukan dan verifikasi peserta"
+    ],
+    "teknologi": ["Vue.js", "Nuxt.js", "TailwindCSS", "SatuSehat HL7 API", "PostgreSQL"],
+    "thumbnail": "clinic_patient"
+  },
+  {
+    "id": "hospital-system",
+    "name": "Sistem Rumah Sakit (SIMRS)",
+    "description": "Sistem Informasi Manajemen Rumah Sakit skala penuh yang mengelola IGD, rawat jalan, rawat inap, ICU, laboratorium bedah, keuangan terpusat, dan integrasi asuransi.",
+    "kategori": "Healthcare System",
+    "fitur_utama": [
+      "Manajemen bangsal rawat inap terpadu (bed management live)",
+      "Pencatatan tindakan medis, rekam laboratorium, dan radiologi",
+      "Klaim asuransi kesehatan swasta dan BPJS Kesehatan secara digital",
+      "Modul pembelian & apotek gudang farmasi tersentralisasi"
+    ],
+    "teknologi": ["Nuxt.js", "TailwindCSS", "Vite", "Java Spring Boot API", "OracleDB"],
+    "thumbnail": "hospital_suite"
+  },
+  {
+    "id": "telemedicine-system",
+    "name": "Sistem Telemedicine & Chat Dokter",
+    "description": "Konsultasi kesehatan digital kapan saja. Dilengkapi konsultasi live chat, video call medis berdefinisi tinggi, resep online, dan pengiriman obat mitra kurir.",
+    "kategori": "Healthcare System",
+    "fitur_utama": [
+      "Video call & voice call medis terenkripsi berbasis WebRTC",
+      "Modul konsultasi teks (chat) dokter lengkap dengan pengiriman berkas",
+      "E-resep yang ditransmisikan langsung ke apotek terdekat rekanan",
+      "Sistem pembayaran konsultasi via e-wallet terintegrasi"
+    ],
+    "teknologi": ["Vue.js", "Nuxt.js", "WebRTC", "Socket.io", "TailwindCSS", "Node.js"],
+    "thumbnail": "telemed_consult"
+  },
+  {
+    "id": "finance-system",
+    "name": "Sistem Finance & Corporate Accounting",
+    "description": "Software manajemen keuangan korporat multi-cabang untuk mengontrol arus kas, budgeting tahunan, pengeluaran kas kecil (petty cash), hingga neraca keuangan.",
+    "kategori": "Enterprise System",
+    "fitur_utama": [
+      "Konsolidasi laporan laba-rugi multi-anak-cabang",
+      "Sistem persetujuan berjenjang (multi-level approval) anggaran",
+      "Pencatatan arus kas operasional, investasi, dan pendanaan",
+      "Rekonsiliasi bank otomatis dengan file mutasi ekspor"
+    ],
+    "teknologi": ["Vue.js", "Nuxt.js", "TailwindCSS", "REST API", "PWA", "PostgreSQL"],
+    "thumbnail": "finance_charts"
+  },
+  {
+    "id": "efaktur-system",
+    "name": "Modul E-Faktur Pajak Otomatis",
+    "description": "Aplikasi pembantu perpajakan yang mengintegrasikan penjualan ERP dengan pembuatan e-faktur PPN masukan & keluaran, mendukung ekspor CSV yang kompatibel dengan DJP Online.",
+    "kategori": "Enterprise System",
+    "fitur_utama": [
+      "Auto-generate Faktur Pajak dari dokumen invoice penjualan",
+      "Ekspor PDF e-Faktur dengan format dan QR-Code standar dirjen pajak",
+      "Skema impor file CSV e-Faktur DJP massal tanpa input manual",
+      "Kalkulator tarif PPN 11% (atau terbaru) otomatis terintegrasi"
+    ],
+    "teknologi": ["Vue.js", "TailwindCSS", "REST API", "Node.js", "SupaBase"],
+    "thumbnail": "efaktur_tax"
+  },
+  {
+    "id": "bank-reconciliation",
+    "name": "Sistem Bank Rekonsiliasi",
+    "description": "Layanan pencocokan otomatis antara pencatatan buku kas internal perusahaan dengan laporan rekening koran dari berbagai bank (auto-matching statement) lewat engine AI pencocokan deskripsi.",
+    "kategori": "Enterprise System",
+    "fitur_utama": [
+      "Import mutasi bank multi format (MT940, CSV, Excel dari BCA, Mandiri, BNI, BRI)",
+      "Smart-matching algorithm mencocokkan nominal dan kemiripan deskripsi transaksi",
+      "Generate otomatis jurnal penyesuaian untuk selisih transaksi",
+      "Dashboard selisih kas belum tercatat untuk memudahkan auditor"
+    ],
+    "teknologi": ["Vue.js", "Nuxt.js", "TailwindCSS", "REST API", "Python Analytics API"],
+    "thumbnail": "reconciliation_match"
+  }
+]
